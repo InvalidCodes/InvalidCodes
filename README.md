@@ -1,6 +1,6 @@
 ## Hi, I'm Yunfei (Faye) Ge 👋
 
-I'm an **M.S. student in Computer Engineering at Northwestern University (2025–2027)** and currently an **Embodied AI Research Intern at BAAI** in Beijing. I did my **B.Eng. in Computer Science at Shanghai University (2021–2025)**.
+I'm an **M.S. student in Computer Engineering at Northwestern University (2025–2027)** and currently an **Embodied AI Research Intern at BAAI** in Beijing.
 
 I work on **embodied AI and multimodal agents**.
 
